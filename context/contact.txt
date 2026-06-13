@@ -1,0 +1,6 @@
+<h2>Lokasi</h2>
+			<iframe loading="lazy"
+					src="https://maps.google.com/maps?q=Mercedes-Benz%20Commercial%20Vehicles%20PT%20Citrakarya%20Pranata&#038;t=m&#038;z=15&#038;output=embed&#038;iwloc=near"
+					title="Mercedes-Benz Commercial Vehicles PT Citrakarya Pranata"
+					aria-label="Mercedes-Benz Commercial Vehicles PT Citrakarya Pranata"
+			></iframe>

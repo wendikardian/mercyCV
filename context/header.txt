@@ -1,0 +1,18 @@
+<img width="64" height="64" src="https://www.mercedesbenz-ckp-cv.com/wp-content/uploads/2023/03/cropped-MB-star_n_web-1.png" alt="" loading="lazy" />
+			PT Citrakarya Pranata
+Authorized Mercedes-Benz Dealer Commercial Vehicle
+			            <button>
+                            </button>
+            <ul id="menu-menu_utama-2"><li data-vertical-menu=750px><a href="https://www.mercedesbenz-ckp-cv.com/">Beranda</a></li>
+<li data-vertical-menu=750px><a href="https://www.mercedesbenz-ckp-cv.com/tentang-kami/">Tentang Kami</a></li>
+<li data-vertical-menu=750px><a href="https://www.mercedesbenz-ckp-cv.com/penjualan/">Penjualan</a></li>
+<li data-vertical-menu=750px><a href="https://www.mercedesbenz-ckp-cv.com/purna-jual/">Purna Jual</a></li>
+<li data-vertical-menu=750px><a href="https://www.mercedesbenz-ckp-cv.com/pelatihan/">Pelatihan</a></li>
+<li data-vertical-menu=750px><a href="https://www.mercedesbenz-ckp-cv.com/kontak/">Kontak</a></li>
+<li data-vertical-menu=750px><a href="https://www.mercedesbenz-ckp-cv.com/berita-promo/">Berita &#038; Promo</a></li>
+<li data-vertical-menu=750px><a href="https://www.mercedesbenz-ckp-cv.com/privacy-policy/">Privacy Policy</a></li>
+</ul>
+						<a href="https://www.mercedesbenz-ckp-cv.com" target="_self" rel="noopener">
+                            <img src="" title="" alt="" />
+						</a>
+					<button type="button">X</button>

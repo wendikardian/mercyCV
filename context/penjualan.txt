@@ -1,0 +1,51 @@
+<h2>Bus &amp; Truck Kami</h2>
+					<iframe src="https://daimlertruckid.com/id/widget/product?dealer_id=11&utm_source=ckp&utm_medium=widget&utm_content=dealerid_11&utm_term=organic&utm_campaign=aon_ckp" width="100%" height="1300"></iframe>
+					Chassis Bus
+												<figure>
+											<a href="https://www.mercedesbenz-ckp-cv.com/oh/">
+							<img width="317" height="178" src="https://www.mercedesbenz-ckp-cv.com/wp-content/uploads/2023/03/oh-1626-modeloverview.jpg" alt="" srcset="https://www.mercedesbenz-ckp-cv.com/wp-content/uploads/2023/03/oh-1626-modeloverview.jpg 317w, https://www.mercedesbenz-ckp-cv.com/wp-content/uploads/2023/03/oh-1626-modeloverview-300x168.jpg 300w" sizes="(max-width: 317px) 100vw, 317px" />								</a>
+											<figcaption>OH</figcaption>
+										</figure>
+					-
+												<figure>
+											<a href="https://www.mercedesbenz-ckp-cv.com/o-500/">
+							<img width="317" height="178" src="https://www.mercedesbenz-ckp-cv.com/wp-content/uploads/2023/03/O-500-1.jpg" alt="" srcset="https://www.mercedesbenz-ckp-cv.com/wp-content/uploads/2023/03/O-500-1.jpg 317w, https://www.mercedesbenz-ckp-cv.com/wp-content/uploads/2023/03/O-500-1-300x168.jpg 300w" sizes="(max-width: 317px) 100vw, 317px" />								</a>
+											<figcaption>O 500</figcaption>
+										</figure>
+					-
+												<figure>
+											<a href="https://www.mercedesbenz-ckp-cv.com/of/">
+							<img width="317" height="178" src="https://www.mercedesbenz-ckp-cv.com/wp-content/uploads/2023/03/OF-1.jpg" alt="Mercedes-Benz Bus Chassis OF" srcset="https://www.mercedesbenz-ckp-cv.com/wp-content/uploads/2023/03/OF-1.jpg 317w, https://www.mercedesbenz-ckp-cv.com/wp-content/uploads/2023/03/OF-1-300x168.jpg 300w" sizes="(max-width: 317px) 100vw, 317px" />								</a>
+											<figcaption>OF</figcaption>
+										</figure>
+					-
+					<h2>Truck Kami</h2>
+					Konstruksi
+												<figure>
+											<a href="https://www.mercedesbenz-ckp-cv.com/construction-axor/">
+							<img width="450" height="341" src="https://www.mercedesbenz-ckp-cv.com/wp-content/uploads/2023/03/axor-mining-IND.png" alt="Mercedes-Benz Mining Axor Truck" srcset="https://www.mercedesbenz-ckp-cv.com/wp-content/uploads/2023/03/axor-mining-IND.png 450w, https://www.mercedesbenz-ckp-cv.com/wp-content/uploads/2023/03/axor-mining-IND-300x227.png 300w" sizes="(max-width: 450px) 100vw, 450px" />								</a>
+											<figcaption>Axor</figcaption>
+										</figure>
+					Distribusi
+												<figure>
+											<a href="https://www.mercedesbenz-ckp-cv.com/distribution-axor/">
+							<img width="450" height="341" src="https://www.mercedesbenz-ckp-cv.com/wp-content/uploads/2023/03/axor-distribution-IND.png" alt="Mercedes-Benz Distribution Axor Truck" srcset="https://www.mercedesbenz-ckp-cv.com/wp-content/uploads/2023/03/axor-distribution-IND.png 450w, https://www.mercedesbenz-ckp-cv.com/wp-content/uploads/2023/03/axor-distribution-IND-300x227.png 300w" sizes="(max-width: 450px) 100vw, 450px" />								</a>
+											<figcaption>Axor</figcaption>
+										</figure>
+					Pertambangan
+												<figure>
+											<a href="https://www.mercedesbenz-ckp-cv.com/mining-axor/">
+							<img width="450" height="341" src="https://www.mercedesbenz-ckp-cv.com/wp-content/uploads/2023/03/axor-mining-IND.png" alt="Mercedes-Benz Mining Axor Truck" srcset="https://www.mercedesbenz-ckp-cv.com/wp-content/uploads/2023/03/axor-mining-IND.png 450w, https://www.mercedesbenz-ckp-cv.com/wp-content/uploads/2023/03/axor-mining-IND-300x227.png 300w" sizes="(max-width: 450px) 100vw, 450px" />								</a>
+											<figcaption>Axor</figcaption>
+										</figure>
+					Truck Spesial
+												<figure>
+											<a href="https://www.mercedesbenz-ckp-cv.com/special-trucks-unimog/">
+							<img width="450" height="341" src="https://www.mercedesbenz-ckp-cv.com/wp-content/uploads/2023/03/modelthumb-unimog-u-4000.png" alt="Mercedes-Benz Unimog Special Trucks" srcset="https://www.mercedesbenz-ckp-cv.com/wp-content/uploads/2023/03/modelthumb-unimog-u-4000.png 450w, https://www.mercedesbenz-ckp-cv.com/wp-content/uploads/2023/03/modelthumb-unimog-u-4000-300x227.png 300w" sizes="(max-width: 450px) 100vw, 450px" />								</a>
+											<figcaption>Unimog U 4000 / U 5000</figcaption>
+										</figure>
+					<style>
+    .hidden {
+        display: none;
+    }
+</style>

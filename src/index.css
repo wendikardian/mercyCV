@@ -1,0 +1,177 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Mercedes Corporate Fonts */
+@font-face {
+  font-family: 'Corp';
+  src: url('./assets/fonts/corp_light.otf') format('opentype');
+  font-weight: 300;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Corp';
+  src: url('./assets/fonts/corp_reg.otf') format('opentype');
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Corp';
+  src: url('./assets/fonts/corp_demi.otf') format('opentype');
+  font-weight: 600;
+  font-style: normal;
+  font-display: swap;
+}
+
+/* Custom Base Styles */
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+
+  body {
+    @apply antialiased text-mercedes-gray-900 bg-mercedes-white;
+    font-family: 'Corp', 'Helvetica Neue', Arial, sans-serif;
+    margin: 0;
+  }
+
+  /* Custom scrollbar for luxury feel */
+  ::-webkit-scrollbar {
+    width: 8px;
+  }
+
+  ::-webkit-scrollbar-track {
+    @apply bg-mercedes-gray-100;
+  }
+
+  ::-webkit-scrollbar-thumb {
+    @apply bg-mercedes-gray-400 rounded-full;
+  }
+
+  ::-webkit-scrollbar-thumb:hover {
+    @apply bg-mercedes-gray-500;
+  }
+}
+
+/* Reusable Component Styles */
+@layer components {
+  .btn-primary {
+    @apply px-8 py-3 bg-mercedes-black text-mercedes-white font-medium
+           tracking-wider uppercase text-sm transition-all duration-300
+           hover:bg-mercedes-gray-800 focus:outline-none focus:ring-2
+           focus:ring-mercedes-gray-400 focus:ring-offset-2;
+  }
+
+  .btn-secondary {
+    @apply px-8 py-3 bg-transparent text-mercedes-black font-medium
+           tracking-wider uppercase text-sm border border-mercedes-black
+           transition-all duration-300 hover:bg-mercedes-black
+           hover:text-mercedes-white focus:outline-none focus:ring-2
+           focus:ring-mercedes-gray-400 focus:ring-offset-2;
+  }
+
+  .btn-ghost {
+    @apply px-4 py-2 bg-transparent text-mercedes-white font-medium
+           tracking-wider uppercase text-sm transition-all duration-300
+           hover:bg-white/10 focus:outline-none;
+  }
+
+  .link-underline {
+    @apply relative inline-block after:content-[''] after:absolute
+           after:w-0 after:h-[1px] after:bottom-0 after:left-0
+           after:bg-current after:transition-all after:duration-300
+           hover:after:w-full;
+  }
+
+  .container-mercedes {
+    @apply max-w-[1440px] mx-auto px-4 sm:px-6 lg:px-8;
+  }
+
+  .news-promo-content h2,
+  .news-promo-content h3,
+  .news-promo-content h4,
+  .news-promo-content h5 {
+    @apply font-corp font-semibold text-mercedes-gray-900;
+  }
+
+  .news-promo-content h2 {
+    @apply text-2xl;
+  }
+
+  .news-promo-content h5 {
+    @apply text-lg;
+  }
+
+  .news-promo-content p {
+    @apply font-corp font-light leading-relaxed text-mercedes-gray-700;
+  }
+
+  .news-promo-content ul {
+    @apply list-disc space-y-2 pl-5;
+  }
+
+  .news-promo-content li {
+    @apply font-corp font-light leading-relaxed text-mercedes-gray-700;
+  }
+
+  .news-promo-content a {
+    @apply text-mercedes-black underline underline-offset-4 transition-colors hover:text-mercedes-gray-600;
+  }
+
+  .news-promo-content hr {
+    @apply my-6 border-mercedes-gray-200;
+  }
+}
+
+/* Utility Classes */
+@layer utilities {
+  .text-balance {
+    text-wrap: balance;
+  }
+}
+
+/* Slider Progress Animation */
+@keyframes progress {
+  from {
+    width: 0%;
+  }
+  to {
+    width: 100%;
+  }
+}
+
+.animate-progress {
+  animation: progress linear forwards;
+}
+
+/* Customer Logo Marquee */
+@keyframes customer-marquee {
+  from {
+    transform: translateX(0);
+  }
+  to {
+    transform: translateX(-33.333%);
+  }
+}
+
+.customer-marquee-track {
+  animation: customer-marquee 42s linear infinite;
+}
+
+.customer-marquee-track--reverse {
+  animation-direction: reverse;
+}
+
+.customer-marquee:hover .customer-marquee-track {
+  animation-play-state: paused;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .customer-marquee-track {
+    animation: none;
+  }
+}

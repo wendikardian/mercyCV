@@ -1,0 +1,68 @@
+PT. Citrakarya Pranata
+		<table style="width: 100%;"><tbody><tr><td>Layanan Konsumen</td><td><a style="color: #ffffff;" href="tel:+622286028602">: +62 22 86028602</a></td></tr><tr><td>Layanan 24 jam</td><td>: +62 811-2333-898 </td></tr><tr><td>Email</td><td>:mercedesckpcv@gmail.com</td></tr></tbody></table>
+			Sales CV
+		<section id="footer-location-opening-times-wrapper">
+<table style="color: var( --e-global-color-text ); font-family: var( --e-global-typography-text-font-family ), Sans-serif; font-weight: var( --e-global-typography-text-font-weight ); width: 100%;">
+<tbody>
+<tr>
+<td>Jam Operasional</td>
+<td>
+&nbsp;
+</td>
+</tr>
+<tr>
+<td>Senin - Jumat</td>
+<td>: 08.00 - 17.00</td>
+</tr>
+<tr>
+<td>Sabtu</td>
+<td>:&nbsp;08.00 - 13.00</td>
+</tr>
+<tr>
+<td>&nbsp;</td>
+<td>&nbsp;</td>
+</tr>
+<tr>
+<td>&nbsp;</td>
+<td>&nbsp;</td>
+</tr>
+<tr>
+<td>&nbsp;</td>
+<td>&nbsp;</td>
+</tr>
+</tbody>
+</table>
+</section>
+			Service & Parts CV
+		<section id="footer-location-opening-times-wrapper"><table style="color: var( --e-global-color-text ); font-family: var( --e-global-typography-text-font-family ), Sans-serif; font-weight: var( --e-global-typography-text-font-weight ); width: 100%;"><tbody><tr><td>Jam Operasional</td><td> </td></tr><tr><td>Senin - Jumat</td><td>: 08.00 - 17.00</td></tr><tr><td>Sabtu</td><td>: 08.00 - 13.00</td></tr><tr><td> </td><td> </td></tr><tr><td> </td><td> </td></tr><tr><td> </td><td> </td></tr></tbody></table></section>
+			Lokasi Kami
+		<p>Jl. Soekarno-Hatta No.727<br />40286 Bandung<br /><a href="tel:+622286028602">Tel: +62 22 86028602</a></p><p><a href="https://api.whatsapp.com/send?phone=6281120211274&amp;text=Hai%2C%20saya%20mengetahui%20Whatsapp%20ini%20melalui%20website%20CV%20Citrakarya%20Pranata%20dan%20saya%20ingin%20bertanya%20tentang...">Whatsapp: +62 811-2021-1274</a></p>
+			<a style="font-family: corpoa;" href="https://www.mercedesbenz-ckp-cv.com/contact/">Lihat Lokasi > </a>
+			Copyright © 2024 PT Citrakarya Pranata
+						 <ul>
+														<li>
+					    <a
+						href="https://www.facebook.com/MercedesBenzCV.CKP" aria-label="Facebook" >
+                                                                                                            </a>
+                    </li>
+                    														<li>
+					    <a
+						href="https://www.instagram.com/mercedesbenzckp_cv/" aria-label="Instagram" >
+                                                                                                            </a>
+                    </li>
+                    														<li>
+					    <a
+						href="https://www.youtube.com/@mercedes-benzcitrakaryapra1716" aria-label="Youtube" >
+                                                                                                            </a>
+                    </li>
+                    														<li>
+					    <a
+						href="https://www.linkedin.com/company/mercedes-benz-pt-citrakarya-pranata-west-java" aria-label="LinkedIn" >
+                                                                                                            </a>
+                    </li>
+                    														<li>
+					    <a
+						href="https://api.whatsapp.com/send?phone=6281120211274&#038;text=Hai%2C%20saya%20mengetahui%20Whatsapp%20ini%20melalui%20website%20CV%20Citrakarya%20Pranata%2C%20dan%20saya%20ingin%20bertanya%20tentang%20..." aria-label="Whatsapp" >
+                                                                                                            </a>
+                    </li>
+                    							</ul>

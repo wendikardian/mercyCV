@@ -1,0 +1,77 @@
+<style>
+    .bus-kami, .truck-kami, .text-truck {
+        display: none;
+    }
+</style>
+															<h3>
+									Check Our Part								</h3>
+									<button type="button" data-dismiss="premium-modal">&times;</button>
+						<style>.elementor-2165 .elementor-element.elementor-element-3ac7532{width:var( --container-widget-width, 25% );max-width:25%;--container-widget-width:25%;--container-widget-flex-grow:0;}.elementor-widget-button .elementor-button{font-family:var( --e-global-typography-accent-font-family ), Sans-serif;font-weight:var( --e-global-typography-accent-font-weight );background-color:var( --e-global-color-accent );}.elementor-2165 .elementor-element.elementor-element-28080e3 .elementor-button{font-family:"corpoa", Sans-serif;font-weight:500;background-color:#000000;}.elementor-2165 .elementor-element.elementor-element-28080e3 > .elementor-widget-container{margin:20px 20px 20px 20px;}</style>
+						<section data-id="c985485" data-element_type="section">
+		</section>
+				<section data-id="f1c1a61" data-element_type="section">
+					<iframe style="width:100%;max-width:none;display:block;border:0;opacity:0;pointer-events:none;" frameborder="0" src="https://www.mercedesbenz-ckp-cv.com/?n2prerender=1&amp;n2app=smartslider&amp;n2controller=slider&amp;n2action=iframe&amp;sliderid=6&amp;iseditor=1&amp;hash=43b494e120e82e3f1026a010de07ebfc" onload="window.n2SSIframeLoader||function(){var i=[];function t(i,t){this.i=t,this.frame=i,this.window=i.ownerDocument.defaultView,this.document=this.window.document,this.bt=&quot;rtl&quot;===this.document.documentElement.getAttribute(&quot;dir&quot;),this._width=0,this.verticalOffsetTop=[],this.verticalOffsetBottom=[]}window.addEventListener(&quot;message&quot;,(function(e){for(var t=0;t&lt;i.length;t++)i[t]&amp;&amp;i[t].match(e.source)&amp;&amp;i[t].message(e.data)})),t.prototype.match=function(i){return i===(this.frame.contentWindow||this.frame.contentDocument)&amp;&amp;(this.frameContent=this.frame.contentWindow||this.frame.contentDocument,!0)},t.prototype.message=function(i){switch(i.key){case&quot;setLocation&quot;:&quot;function&quot;==typeof this.window.zajax_goto?this.window.zajax_goto(i.location):this.window.location=i.location;break;case&quot;ready&quot;:this.frameContent.postMessage({key:&quot;ackReady&quot;,windowInnerHeight:window.innerHeight},&quot;*&quot;);break;case&quot;option&quot;:switch(i.name){case&quot;forceFullWidth&quot;:this.document.body.style.overflowX=&quot;hidden&quot;,this.resizeForceFullWidth(),this.resizeForceFullWidthCallback=this.resizeForceFullWidth.bind(this),window.addEventListener(&quot;resize&quot;,this.resizeForceFullWidthCallback),this.fullWidthTo=this.document.querySelector(&quot;.edit-post-visual-editor,.fl-responsive-preview .fl-builder-content&quot;),this.watchWidth();break;case&quot;fullPage&quot;:this.resizeFullPage(),this.resizeFullPageCallback=this.resizeFullPage.bind(this),window.addEventListener(&quot;resize&quot;,this.resizeFullPageCallback);break;case&quot;focusOffsetTop&quot;:this.verticalOffsetTop=this.document.querySelectorAll(i.value);break;case&quot;focusOffsetBottom&quot;:this.verticalOffsetBottom=this.document.querySelectorAll(i.value);break;case&quot;margin&quot;:this.frame.parentNode.style.margin=i.value;break;case&quot;height&quot;:this.frame.style.height=i.value+&quot;px&quot;,requestAnimationFrame(function(){this.opacity=1}.bind(this.frame.style))}}},t.prototype.exists=function(){return!!this.frame.isConnected||(i[this.i]=!1,this.observer&amp;&amp;(this.observer.unobserve(this.fullWidthTo),delete this.observer),this.resizeForceFullWidthCallback&amp;&amp;window.removeEventListener(&quot;resize&quot;,this.resizeForceFullWidthCallback),this.resizeFullPageCallback&amp;&amp;window.removeEventListener(&quot;resize&quot;,this.resizeFullPageCallback),!1)},t.prototype.watchWidth=function(){if(this.fullWidthTo){var i=0;this.observer=new ResizeObserver(function(t){var s=t[0];i!==s.contentRect.width&amp;&amp;(i=s.contentRect.width,this.resizeForceFullWidth())}.bind(this)),this.observer.observe(this.fullWidthTo)}},t.prototype.resizeForceFullWidth=function(){if(this.exists()){var i=0,t=0;if(this.fullWidthTo){var s=this.fullWidthTo.getBoundingClientRect();t=s.width,i=this.bt?-t+s.right:s.left}var h,n=t&gt;0?t:this.document.body.clientWidth,o=window.getComputedStyle(this.frame.parentNode);(this._width-n&lt;=0||this._width-n&gt;1)&amp;&amp;(h=this.bt?n-this.frame.parentNode.getBoundingClientRect().right-parseInt(o.getPropertyValue(&quot;padding-right&quot;))-parseInt(o.getPropertyValue(&quot;border-right-width&quot;))+i:-this.frame.parentNode.getBoundingClientRect().left-parseInt(o.getPropertyValue(&quot;padding-left&quot;))-parseInt(o.getPropertyValue(&quot;border-left-width&quot;))+i,this._offset!==h&amp;&amp;(this.frame.style.transform=&quot;translateX(&quot;+h+&quot;px)&quot;,this._offset=h),this._width!==n&amp;&amp;(this.frame.style.width=n+&quot;px&quot;,this._width=n))}},t.prototype.resizeFullPage=function(e){if(this.exists()){var i,t=window.innerHeight,s=0,h=0;for(window.parent!==window&amp;&amp;(t=Math.min(t,window.screen.height)),i=0;i&lt;this.verticalOffsetTop.length;i++)s-=this.verticalOffsetTop[i].offsetHeight;for(i=0;i&lt;this.verticalOffsetBottom.length;i++)h-=this.verticalOffsetBottom[i].offsetHeight;this.frameContent.postMessage({key:&quot;fullpage&quot;,height:t,offsetTop:s,offsetBottom:h},&quot;*&quot;)}},t.prototype.reset=function(){this.resizeForceFullWidthCallback&amp;&amp;(window.removeEventListener(&quot;resize&quot;,this.resizeForceFullWidthCallback),delete this.resizeForceFullWidthCallback),this.resizeFullPageCallback&amp;&amp;(window.removeEventListener(&quot;resize&quot;,this.resizeFullPageCallback),delete this.resizeFullPageCallback),this.observer&amp;&amp;(this.observer.disconnect(),delete this.observer),this.frame.parentNode.style.margin=&quot;0px&quot;,this.frame.style.height=&quot;auto&quot;,this.opacity=1,this.frame.style.transform=&quot;none&quot;,this.frame.style.width=&quot;100%&quot;},window.n2SSIframeLoader=function(s){var h=new t(s,i.length);return i.push(h),h}}();n2SSIframeLoader(this);"></iframe>
+					<a href="https://www.mercedesbenz-ckp-cv.com/part/">
+									Click here
+					</a>
+		</section>
+							<button type="button" data-dismiss="premium-modal">
+								Close							</button>
+					<h2>product Kami</h2>
+					Chassis Bus
+												<figure>
+											<a href="https://www.mercedesbenz-ckp-cv.com/oh/">
+							<img width="317" height="178" src="https://www.mercedesbenz-ckp-cv.com/wp-content/uploads/2023/03/oh-1626-modeloverview.jpg" alt="" srcset="https://www.mercedesbenz-ckp-cv.com/wp-content/uploads/2023/03/oh-1626-modeloverview.jpg 317w, https://www.mercedesbenz-ckp-cv.com/wp-content/uploads/2023/03/oh-1626-modeloverview-300x168.jpg 300w" sizes="(max-width: 317px) 100vw, 317px" />								</a>
+											<figcaption>OH</figcaption>
+										</figure>
+												<figure>
+											<a href="https://www.mercedesbenz-ckp-cv.com/o-500/">
+							<img width="317" height="178" src="https://www.mercedesbenz-ckp-cv.com/wp-content/uploads/2023/03/O-500-1.jpg" alt="" srcset="https://www.mercedesbenz-ckp-cv.com/wp-content/uploads/2023/03/O-500-1.jpg 317w, https://www.mercedesbenz-ckp-cv.com/wp-content/uploads/2023/03/O-500-1-300x168.jpg 300w" sizes="(max-width: 317px) 100vw, 317px" />								</a>
+											<figcaption>O 500</figcaption>
+										</figure>
+												<figure>
+											<a href="https://www.mercedesbenz-ckp-cv.com/of/">
+							<img width="317" height="178" src="https://www.mercedesbenz-ckp-cv.com/wp-content/uploads/2023/03/OF-1.jpg" alt="Mercedes-Benz Bus Chassis OF" srcset="https://www.mercedesbenz-ckp-cv.com/wp-content/uploads/2023/03/OF-1.jpg 317w, https://www.mercedesbenz-ckp-cv.com/wp-content/uploads/2023/03/OF-1-300x168.jpg 300w" sizes="(max-width: 317px) 100vw, 317px" />								</a>
+											<figcaption>OF</figcaption>
+										</figure>
+					<h2>Truck Kami</h2>
+					Axor Series
+																<a href="https://www.mercedesbenz-ckp-cv.com/construction-axor/">
+							<img width="450" height="341" src="https://www.mercedesbenz-ckp-cv.com/wp-content/uploads/2023/03/axor-mining-IND.png" alt="Mercedes-Benz Mining Axor Truck" srcset="https://www.mercedesbenz-ckp-cv.com/wp-content/uploads/2023/03/axor-mining-IND.png 450w, https://www.mercedesbenz-ckp-cv.com/wp-content/uploads/2023/03/axor-mining-IND-300x227.png 300w" sizes="(max-width: 450px) 100vw, 450px" />								</a>
+					Truck Spesial
+												<figure>
+											<a href="https://www.mercedesbenz-ckp-cv.com/special-trucks-unimog/">
+							<img width="450" height="341" src="https://www.mercedesbenz-ckp-cv.com/wp-content/uploads/2023/03/modelthumb-unimog-u-4000.png" alt="Mercedes-Benz Unimog Special Trucks" srcset="https://www.mercedesbenz-ckp-cv.com/wp-content/uploads/2023/03/modelthumb-unimog-u-4000.png 450w, https://www.mercedesbenz-ckp-cv.com/wp-content/uploads/2023/03/modelthumb-unimog-u-4000-300x227.png 300w" sizes="(max-width: 450px) 100vw, 450px" />								</a>
+											<figcaption>Unimog U 4000 / U 5000</figcaption>
+										</figure>
+					<iframe src="https://daimlertruckid.com/id/widget/product?dealer_id=11&utm_source=ckp&utm_medium=widget&utm_content=dealerid_11&utm_term=organic&utm_campaign=aon_ckp" width="100%" height="1000"></iframe>
+					<h2>Spare part Kami</h2>
+					Dual Presure Gauge
+																<a href="https://api.whatsapp.com/send?phone=6281120211274&#038;text=Hai%2C%20saya%20mengetahui%20nomer%20ini%20dari%20Website%20CV%20PT%20Citrakarya%20Pranata%20dan%20ingin%20menanyakan%20tentang%20sparepart%20CV.%20Terima%20kasih">
+							<img width="819" height="1024" src="https://www.mercedesbenz-ckp-cv.com/wp-content/uploads/2025/08/1-819x1024.jpg" alt="" srcset="https://www.mercedesbenz-ckp-cv.com/wp-content/uploads/2025/08/1-819x1024.jpg 819w, https://www.mercedesbenz-ckp-cv.com/wp-content/uploads/2025/08/1-240x300.jpg 240w, https://www.mercedesbenz-ckp-cv.com/wp-content/uploads/2025/08/1-768x960.jpg 768w, https://www.mercedesbenz-ckp-cv.com/wp-content/uploads/2025/08/1.jpg 1080w" sizes="(max-width: 819px) 100vw, 819px" />								</a>
+					Pulley
+												<figure>
+											<a href="https://api.whatsapp.com/send?phone=6281120211274&#038;text=Hai%2C%20saya%20mengetahui%20nomer%20ini%20dari%20Website%20CV%20PT%20Citrakarya%20Pranata%20dan%20ingin%20menanyakan%20tentang%20sparepart%20CV.%20Terima%20kasih">
+							<img width="819" height="1024" src="https://www.mercedesbenz-ckp-cv.com/wp-content/uploads/2025/06/19-819x1024.jpg" alt="" srcset="https://www.mercedesbenz-ckp-cv.com/wp-content/uploads/2025/06/19-819x1024.jpg 819w, https://www.mercedesbenz-ckp-cv.com/wp-content/uploads/2025/06/19-240x300.jpg 240w, https://www.mercedesbenz-ckp-cv.com/wp-content/uploads/2025/06/19-768x960.jpg 768w, https://www.mercedesbenz-ckp-cv.com/wp-content/uploads/2025/06/19.jpg 1080w" sizes="(max-width: 819px) 100vw, 819px" />								</a>
+											<figcaption></figcaption>
+										</figure>
+					<a href="https://www.mercedesbenz-ckp-cv.com/part/">
+									More
+					</a>
+					<h2>Hubungi Kami untuk informasi lebih lengkap</h2>
+					<a href="https://api.whatsapp.com/send?phone=6281120211274&#038;text=Hai%2C%20saya%20mengetahui%20Whatsapp%20ini%20melalui%20website%20CV%20Citrakarya%20Pranata%2C%20dan%20saya%20ingin%20bertanya%20tentang%20..." target="_blank">
+									Hubungi Kami
+					</a>
+					<h4>Produk &amp; Layanan</h4>
+			<a href="https://www.mercedesbenz-ckp-cv.com/contact/">
+						</a>
+					<h2><a href="https://www.mercedesbenz-ckp-cv.com/contact/">Lokasi Kami</a></h2>
+					<p><a href="https://www.mercedesbenz-ckp-cv.com/contact/">Lokasi Dealer Bus &amp; Truck  <br>Mercedes-Benz PT Citrakarya Pranata</a></p>
+			<a href="https://api.whatsapp.com/send?phone=628112333898&#038;text=Hai%2C%20Saya%20mengetahui%20nomer%20ini%20dari%20Website%20CV%20CKP%20dan%20ingin%20melakukan%20booking%20service%20secara%20online.">
+						</a>
+					<h2><a href="https://api.whatsapp.com/send?phone=628112333898&#038;text=Hai%2C%20Saya%20mengetahui%20nomer%20ini%20dari%20Website%20CV%20CKP%20dan%20ingin%20melakukan%20booking%20service%20secara%20online.">Booking Service</a></h2>
+					<p><a href="https://api.whatsapp.com/send?phone=628112333898&#038;text=Hai%2C%20Saya%20mengetahui%20nomer%20ini%20dari%20Website%20CV%20CKP%20dan%20ingin%20melakukan%20booking%20service%20secara%20online.">Online Booking Service &amp; <br>Body and Paint</a></p>
+			<a href="https://api.whatsapp.com/send?phone=6281120211274&#038;text=Hai%2C%20saya%20mengetahui%20nomer%20ini%20dari%20Website%20CV%20PT%20Citrakarya%20Pranata%20dan%20ingin%20menanyakan%20tentang%20sparepart%20CV.%20Terima%20kasih">
+						</a>
+					<h2><a href="https://api.whatsapp.com/send?phone=6281120211274&#038;text=Hai%2C%20saya%20mengetahui%20nomer%20ini%20dari%20Website%20CV%20PT%20Citrakarya%20Pranata%20dan%20ingin%20menanyakan%20tentang%20sparepart%20CV.%20Terima%20kasih">Suku Cadang</a></h2>
+					<p><a href="https://api.whatsapp.com/send?phone=6281120211274&#038;text=Hai%2C%20saya%20mengetahui%20nomer%20ini%20dari%20Website%20CV%20PT%20Citrakarya%20Pranata%20dan%20ingin%20menanyakan%20tentang%20sparepart%20CV.%20Terima%20kasih">Spare Parts Asli Mercedes-Benz </a></p>
